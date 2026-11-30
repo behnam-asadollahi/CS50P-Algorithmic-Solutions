@@ -1,40 +1,47 @@
 # CS50P: Algorithmic Solutions & Data Processing
 
-![Python Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CS50P](https://img.shields.io/badge/CS50P-Harvard-red?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CS50P](https://img.shields.io/badge/CS50P-555555?style=for-the-badge)
+![Harvard](https://img.shields.io/badge/Harvard-A51C30?style=for-the-badge)
 
-## 📌 Overview
-This repository contains a curated collection of Python scripts developed as part of **Harvard University's CS50P (Introduction to Programming with Python)**. 
+## Overview
 
-Rather than just completing assignments, I approached these problems to build a strong foundational logic for my future academic pursuits in **Bioinformatics and Computational Biology**. The scripts demonstrate core programming competencies, including control flow, file I/O, API data extraction, and error handling.
+This repository contains a collection of Python scripts developed while completing **Harvard University's CS50P (Introduction to Programming with Python)** alongside independent practice exercises.
 
-## 🧬 Relevance to Bioinformatics
-As a prospective Bioinformatics student, I utilize Python as a tool for problem-solving. The concepts practiced in this repository serve as the building blocks for computational biology:
-*   **Data Extraction & Parsing:** Utilizing `requests` and `json` to fetch and format external data (similar to genomic database querying).
-*   **Statistical Analysis:** Applying the `statistics` module to compute averages and limits on collected datasets.
-*   **Robust Logic:** Implementing safe user inputs and `try/except` loops to ensure stable runtime environments.
+The repository focuses on core programming logic, structured data handling, API requests, and defensive error handling—foundational skills that support subsequent computational biology and bioinformatics workflows.
 
-## 💻 Highlighted Projects
+## Relevance to Bioinformatics
 
-### 1. Quote Analyzer (`Random Quotes- Independent/random_quote.py`)
-A comprehensive script that interacts with an external API (ZenQuotes).
-*   **Features:** Fetches random or multiple data points, parses JSON responses, stores data in local lists, performs statistical analysis (shortest, longest, and average string length), and saves/loads the collected data locally via `.json` files.
-*   **Key Modules:** `requests`, `json`, `statistics`, `sys`, `random`.
+Working with biological datasets requires reliable data parsing, basic statistical summaries, and clean error handling. The scripts in this repository practice these foundational concepts:
 
-### 2. Defensive Programming & Error Handling
-Scripts like `adieu.py` and `guess_the_number.py` focus on resilient code structure.
-*   **Features:** Graceful handling of `EOFError` and `ValueError`, utilizing third-party libraries (like `inflect`), and designing recursive-like while loops for continuous user interaction.
+* **Data Extraction & Parsing:** Utilizing `requests` and `json` to fetch, validate, and format structured external data.
+* **Statistical Analysis:** Applying the `statistics` module to compute summary metrics on collected datasets.
+* **Robust Logic:** Implementing input validation and `try/except` blocks to handle edge cases and maintain stable execution.
 
-### 3. String Manipulation & Control Flow
-Scripts like `camel.py`, `coke.py`, and `bank.py`.
-*   **Features:** Deep string formatting (converting camelCase to snake_case), state management (tracking coins inserted into a machine), and iterative condition checks.
+## Highlighted Projects
 
-## 🛠️ Technologies & Libraries Used
-*   **Language:** Python 3
-*   **Standard Libraries:** `json`, `sys`, `statistics`, `random`
-*   **External Libraries:** `requests` (API integration), `inflect` (String parsing)
+### 1. Quote Analyzer (`random_quotes/`)
+An independent script interacting with an external API (ZenQuotes).
+* **Features:** Fetches single or multiple data points, parses JSON responses, stores records in lists, computes basic length statistics (shortest, longest, and average), and saves/loads data locally in `.json` format.
+* **Key Modules:** `requests`, `json`, `statistics`, `sys`, `random`.
 
-## 📬 Contact
-**Mohammad Behnam Asadollahi**
-* Prospective B.Sc. Student in Bioinformatics / Biotechnology
-* Email: behnam.asadollahi09@gmail.com
+### 2. Defensive Programming & Error Handling (`adieu/`, `guess_the_number/`)
+Scripts focused on resilient input handling and control flow.
+* **Features:** Graceful handling of `EOFError` and `ValueError`, string formatting with third-party packages (`inflect`), and structured `while` loops for continuous user interaction.
+
+### 3. String Manipulation & State Management (`camel/`, `coke/`, `bank/`)
+Core algorithmic problem sets addressing text and state transformations.
+* **Features:** String parsing and case conversion (`camelCase` to `snake_case`), state tracking, and iterative condition checks.
+
+## Technologies & Libraries Used
+
+* **Language:** Python 3
+* **Standard Libraries:** `json`, `sys`, `statistics`, `random`
+* **External Libraries:** `requests` (API integration), `inflect` (string formatting)
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/behnam-asadollahi/CS50P-Algorithmic-Solutions.git](https://github.com/behnam-asadollahi/CS50P-Algorithmic-Solutions.git)
+   cd CS50P-Algorithmic-Solutions
