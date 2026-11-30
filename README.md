@@ -16,7 +16,7 @@ As a prospective Bioinformatics student, I utilize Python as a tool for problem-
 
 ## 💻 Highlighted Projects
 
-### 1. Quote Analyzer (`random_quote.py`)
+### 1. Quote Analyzer (`Random Quotes- Independent/random_quote.py`)
 A comprehensive script that interacts with an external API (ZenQuotes).
 *   **Features:** Fetches random or multiple data points, parses JSON responses, stores data in local lists, performs statistical analysis (shortest, longest, and average string length), and saves/loads the collected data locally via `.json` files.
 *   **Key Modules:** `requests`, `json`, `statistics`, `sys`, `random`.
