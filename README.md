@@ -43,5 +43,5 @@ Core algorithmic problem sets addressing text and state transformations.
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/behnam-asadollahi/CS50P-Algorithmic-Solutions.git](https://github.com/behnam-asadollahi/CS50P-Algorithmic-Solutions.git)
+   git clone https://github.com/behnam-asadollahi/CS50P-Algorithmic-Solutions.git
    cd CS50P-Algorithmic-Solutions
